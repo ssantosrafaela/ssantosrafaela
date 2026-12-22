@@ -1,6 +1,6 @@
 ## hi!
 
-<p> I am getting back to programming! :) </p>
+<p> I am getting back into programming! :) </p>
 
 
 <div style="display: inline_block" align="center"><br>
